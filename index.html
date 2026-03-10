@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Gratitude Cookie</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <p class="eyebrow">Daily Gratitude</p>
+      <h1>A fortune built from the feedback you earned.</h1>
+      <p class="intro">
+        Crack open the cookie to reveal today's reminder, grounded in the real words customers left for you over the years.
+      </p>
+    </section>
+
+    <section class="experience" aria-live="polite">
+      <div class="stage">
+        <button class="cookie-button" id="cookieButton" type="button" aria-controls="fortuneCard" aria-expanded="false">
+          <span class="sr-only">Open the gratitude fortune cookie</span>
+          <span class="cookie-slip teaser" aria-hidden="true">
+            <span class="slip-text">Today's gratitude</span>
+          </span>
+          <span class="cookie whole" id="cookieWhole" aria-hidden="true">
+            <span class="cookie-shape">
+              <span class="cookie-surface"></span>
+              <span class="cookie-pocket"></span>
+              <span class="cookie-fold"></span>
+              <span class="cookie-ridge"></span>
+            </span>
+          </span>
+          <span class="cookie broken" id="cookieBroken" aria-hidden="true">
+            <span class="cookie-slip revealed" aria-hidden="true">
+              <span class="slip-text">Daily gratitude</span>
+            </span>
+            <span class="half left">
+              <span class="half-shell"></span>
+            </span>
+            <span class="half right">
+              <span class="half-shell"></span>
+            </span>
+          </span>
+        </button>
+      </div>
+
+      <article class="fortune-card hidden" id="fortuneCard">
+        <div class="fortune-paper">
+          <p class="fortune-label" id="fortuneDateLabel"></p>
+          <h2 id="gratitudeTitle"></h2>
+          <p class="gratitude-message" id="gratitudeMessage"></p>
+          <blockquote id="verbatimQuote"></blockquote>
+          <p class="quote-source" id="quoteSource"></p>
+          <div class="lucky-section">
+            <p class="lucky-label">Lucky Numbers</p>
+            <div class="lucky-numbers" id="luckyNumbers"></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="controls">
+        <button class="secondary hidden" id="resetButton" type="button">Wrap another cookie</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
